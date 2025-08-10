@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apply linear gradient as background</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #0a0a0a, #1c1c1c);
+  color: #d4af37; /* ทอง */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  background: #121212;
+  border-radius: 20px;
+  box-shadow:
+    0 0 10px #d4af37,
+    0 0 30px #d4af37;
+  padding: 40px;
+  text-align: center;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 2.8rem;
+  margin-bottom: 40px;
+  color: #f1c40f; /* สีทองสดใส */
+  text-shadow:
+    0 0 10px #f1c40f,
+    0 0 20px #d4af37;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(3, 250px);
+  gap: 30px;
+  justify-items: center;
+  align-items: center;
+}
+
+.card {
+  background: linear-gradient(145deg, #2a2a2a, #1b1b1b);
+  border-radius: 15px;
+  box-shadow:
+    0 0 8px #d4af37,
+    inset 0 0 10px #3d3d3d;
+  width: 200px;
+  padding: 25px 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+  color: #d4af37;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow:
+    0 0 20px #f1c40f,
+    inset 0 0 15px #f7d86b;
+}
+
+.card img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 3px #d4af37);
+}
+
+.card h3 {
+  font-size: 1.25rem;
+  margin: 0 0 10px 0;
+  font-weight: 700;
+  color: #f1c40f;
+  text-shadow: 0 0 5px #d4af37;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #cbb54a;
+  text-shadow: 0 0 3px #a58520;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grid-container {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+  </style>
+
+  
+</head>
+<body>
+  <div class="container">
+<div class="container">
+  <h1>เลือกบริการที่คุณสนใจ</h1>
+  <div class="grid-container">
+
+    <!-- แถว 1 -->
+    <a href="#" class="card" style="grid-column: 1 / 2; grid-row: 1;">
+      <img src="https://i.postimg.cc/sfm5pxG5/2-in-1.png" alt="หวยชุด" />
+      <h3>หวยชุด</h3>
+      <p>รวมเลขชุดพรีเมียม ลุ้นรางวัลใหญ่</p>
+    </a>
+
+    <a href="#" class="card" style="grid-column: 2 / 3; grid-row: 1;">
+      <img src="https://i.postimg.cc/sfm5pxG5/2-in-1.png" alt="หวย 2in1" />
+      <h3>หวย 2in1</h3>
+      <p>คู่เดียวเสียวสองต่อ สนุก 2 แบบ</p>
+    </a>
+
+    <a href="#" class="card" style="grid-column: 3 / 4; grid-row: 1;">
+      <img src="https://i.postimg.cc/T3RsQVb2/Tablet-Lottery-Promotional-Design.png" alt="หวยแท็บเล็ต" />
+      <h3>หวยแท็บเล็ต</h3>
+      <p>หวยแท็บเล็ต สะดวก รวดเร็ว</p>
+    </a>
+
+    <!-- col 4,5 แถว 1 ว่าง -->
+
+    <!-- แถว 2 -->
+    <a href="#" class="card" style="grid-column: 1 / 2; grid-row: 2;">
+      <img src="https://i.postimg.cc/ZKsfDjVt/dream-icon.png" alt="ทำนายฝัน" />
+      <h3>ทำนายฝัน</h3>
+      <p>ดูดวงและเลขเด็ดจากความฝัน</p>
+    </a>
+
+    <a href="#" class="card" style="grid-column: 2 / 3; grid-row: 2;">
+      <img src="https://i.postimg.cc/NjvKxLnN/lucky-number.png" alt="เลขเด็ด" />
+      <h3>เลขเด็ด</h3>
+      <p>รวมเลขเด็ดล่าสุดจากทั่วไทย</p>
+    </a>
+
+    <a href="#" class="card" style="grid-column: 3 / 4; grid-row: 2;">
+      <img src="https://i.postimg.cc/kGxLHRjh/number-event.png" alt="เหตุการณ์เลข" />
+      <h3>เหตุการณ์เลข</h3>
+      <p>อัพเดตข่าวสารเลขเด็ด</p>
+    </a>
+ <a href="#" class="card" style="grid-column: 1 / 1; grid-row: 3;">
+      <img src="https://i.postimg.cc/kGxLHRjh/number-event.png" alt="เหตุการณ์เลข" />
+      <h3>สินค้าของเรา</h3>
+      <p>รวมสินค้าจากทางร้าน</p>
+    </a>
+    <!-- col 4,5 แถว 2 ว่าง -->
+
+    <!-- แถว 3 ว่างทั้งหมด -->
+
+  </div>
+</div>
+
+
+  <script>
+    // โค้ดนี้ไม่มี JavaScript ครับ
+
+  </script>
+</body>
+</html>
